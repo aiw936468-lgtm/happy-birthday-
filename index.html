@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Surprise For Wamiq</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#000,#111);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+color:white;
+text-align:center;
+}
+
+.container{
+padding:20px;
+}
+
+.open-btn{
+padding:15px 35px;
+font-size:20px;
+border:none;
+border-radius:50px;
+background:gold;
+color:black;
+font-weight:bold;
+cursor:pointer;
+box-shadow:0 0 20px gold;
+animation:glow 2s infinite;
+}
+
+#surprise{
+display:none;
+animation:fadeIn 2s ease;
+}
+
+h1{
+font-size:50px;
+color:gold;
+margin-bottom:20px;
+}
+
+p{
+font-size:24px;
+line-height:1.6;
+}
+
+@keyframes glow{
+50%{
+box-shadow:0 0 40px gold;
+}
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:scale(.5);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container" id="start">
+<h1>💙 Wamiq 💙</h1>
+<br>
+<button class="open-btn" onclick="showSurprise()">
+Tap To Open 🎁
+</button>
+</div>
+
+<div class="container" id="surprise">
+<h1>🎂 Happy Birthday Wamiq 🎂</h1>
+
+<p>
+May Allah bless you with happiness,
+success and beautiful moments in life. 💙
+</p>
+
+<br>
+
+<p>
+✨ You are special and deserve the best. ✨
+</p>
+
+<br>
+
+<p>
+🎉 Have a Wonderful Birthday 🎉
+</p>
+</div>
+
+<script>
+function showSurprise(){
+document.getElementById("start").style.display="none";
+document.getElementById("surprise").style.display="block";
+}
+</script>
+
+</body>
+</html>
